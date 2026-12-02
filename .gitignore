@@ -1,0 +1,24 @@
+# 凭据
+.env
+brain_credentials.txt
+*credentials*
+
+# 运行时生成的数据库与缓存
+*.sqlite
+*.sqlite.*
+*.db
+data/
+
+# 假设文档属于研究内容,不进本仓库(模板除外)
+hypotheses/*
+!hypotheses/TEMPLATE.md
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# 本地杂物
+*.log
+.vscode/
